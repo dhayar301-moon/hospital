@@ -1,0 +1,172 @@
+/* GENERAL */
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    margin: 0;
+    background: #fffdf5;
+    color: #333;
+}
+
+/* HEADER */
+header {
+    background: linear-gradient(90deg, #ffb703, #fb8500);
+    color: white;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+nav a {
+    color: white;
+    margin: 0 12px;
+    text-decoration: none;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #000;
+}
+
+/* BANNER */
+.banner {
+    background: linear-gradient(rgba(255,183,3,0.85), rgba(251,133,0,0.85)),
+                url("https://images.unsplash.com/photo-1580281657527-47f249e3b3c5");
+    background-size: cover;
+    background-position: center;
+    padding: 80px 20px;
+    text-align: center;
+    color: white;
+}
+
+.banner h1 {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+/* SECTIONS */
+section {
+    padding: 30px;
+    background: white;
+    margin: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(255, 183, 3, 0.2);
+}
+
+/* INPUTS */
+input, button {
+    padding: 10px;
+    margin: 8px;
+    width: 220px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+}
+
+input:focus {
+    outline: none;
+    border-color: #ffb703;
+    box-shadow: 0 0 5px rgba(255,183,3,0.4);
+}
+
+/* BUTTON */
+button {
+    background: #ffb703;
+    color: black;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #fb8500;
+    color: white;
+}
+
+/* TABLE */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+th {
+    background: #ffb703;
+    color: black;
+}
+
+table, th, td {
+    border: 1px solid #ddd;
+    padding: 12px;
+    text-align: center;
+}
+
+tr:nth-child(even) {
+    background: #fff3cd;
+}
+
+tr:hover {
+    background: #ffe8a1;
+}
+
+/* SERVICES GRID */
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.services-grid div {
+    background: #fff3cd;
+    padding: 25px;
+    text-align: center;
+    border-radius: 8px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.services-grid div:hover {
+    background: #ffec99;
+    transform: translateY(-5px);
+}
+
+/* STAR RATING */
+.stars span {
+    font-size: 35px;
+    cursor: pointer;
+    color: #ccc;
+    transition: 0.3s;
+}
+
+.stars span:hover {
+    color: gold;
+}
+
+/* CONTACT MAP */
+iframe {
+    border-radius: 10px;
+    margin-top: 10px;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav {
+        margin-top: 10px;
+    }
+
+    input, button {
+        width: 90%;
+    }
+}
